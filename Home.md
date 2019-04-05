@@ -1,0 +1,1 @@
+Svarog Game Engine has one goal in mind, make a simple, easy to use, and efficient product.
